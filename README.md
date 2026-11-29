@@ -4,14 +4,13 @@
 
 <div align="center">
   <a href="https://github.com/vedasrasmal">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vedas+Rasmal;Robotics+%26+Embedded+Systems;IoT+%26+ROS+2;eYRC+Team+Leader+%7C+Team+6982" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vedas+Rasmal;Robotics+%26+Embedded+Systems;IoT+%26+ROS+2" alt="Typing SVG" />
   </a>
 </div>
 
 ## About Me
 
 - 🎓 B.Tech in Electronics & Telecommunication Engineering, 3rd year, G H Raisoni College of Engineering and Management, Wagholi, Pune
-- 🤖 Team Leader, eYRC Team 6982, Theme "Hola the Explorer" (IIT Bombay)
 - 💡 Interested in robotics, embedded hardware prototyping, signal processing, and data science
 
 ## Tech Stack
@@ -30,7 +29,6 @@
 ## Featured Projects
 
 - **[eldercare-iot-monitor](https://github.com/vedasrasmal/eldercare-iot-monitor)** — IoT screenless chest-worn eldercare monitor prototype
-- **[eyrc-hola-the-explorer](https://github.com/vedasrasmal/eyrc-hola-the-explorer)** — e-Yantra eYRC 2026-27 Team 6982 write-up, full theme Tasks 0–3C
 - **[lifi-optical-transmission](https://github.com/vedasrasmal/lifi-optical-transmission)** — Optical LiFi data and audio transmission
 - **[minor-projects](https://github.com/vedasrasmal/minor-projects)** — ADALINE, CPI, NASA VEDA, MATLAB coursework
 

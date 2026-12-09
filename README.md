@@ -4,14 +4,17 @@
 
 <div align="center">
   <a href="https://github.com/vedasrasmal">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vedas+Rasmal;Robotics+%26+Embedded+Systems;IoT+%26+ROS+2" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vedas+Rasmal;5-Stage+Pipelined+RISC-V+SoC;Robotics+%26+Embedded+Systems;IoT+%26+ROS+2" alt="Typing SVG" />
   </a>
 </div>
 
 ## About Me
 
 - 🎓 B.Tech in Electronics & Telecommunication Engineering, 3rd year, G H Raisoni College of Engineering and Management, Wagholi, Pune
-- 💡 Interested in robotics, embedded hardware prototyping, signal processing, and data science
+- 📐 BSc in Mathematics, IGNOU Delhi (Jan 2026 – Dec 2028)
+- 🔧 Building a 5-stage pipelined RISC-V SoC in Verilog — custom matrix-multiply instruction, caches, UART
+- 🎯 GATE 2027 (EC) candidate
+- 💡 Interested in computer architecture, robotics, embedded hardware prototyping, signal processing, and data science
 
 ## Tech Stack
 
@@ -19,6 +22,7 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Verilog](https://img.shields.io/badge/Verilog-000000?style=for-the-badge)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![ModelSim](https://img.shields.io/badge/ModelSim-000000?style=for-the-badge)
@@ -28,6 +32,8 @@
 
 ## Featured Projects
 
+- **[riscv-pipelined-soc](https://github.com/vedasrasmal/riscv-pipelined-soc)** — 5-stage pipelined RV32I SoC with a custom matrix-multiply instruction, caches and UART; differential-verified, full CPU 1232/1232
+- **[riscv-single-cycle-cpu](https://github.com/vedasrasmal/riscv-single-cycle-cpu)** — RV32I single-cycle CPU in Verilog, 174/174 checks passing
 - **[eldercare-iot-monitor](https://github.com/vedasrasmal/eldercare-iot-monitor)** — IoT screenless chest-worn eldercare monitor prototype
 - **[lifi-optical-transmission](https://github.com/vedasrasmal/lifi-optical-transmission)** — Optical LiFi data and audio transmission
 - **[minor-projects](https://github.com/vedasrasmal/minor-projects)** — ADALINE, CPI, NASA VEDA, MATLAB coursework
